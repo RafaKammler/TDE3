@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:TDE3_BancoRelacional.Models"
+             x:Class="TDE3_BancoRelacional.Pages.ClientesPage"
+             Title="Cadastro de Clientes">
+
+    <Grid RowDefinitions="Auto,*" Padding="20" RowSpacing="12">
+        <VerticalStackLayout Spacing="8">
+            <Entry x:Name="NomeEntry" Placeholder="Nome" />
+            <Entry x:Name="EmailEntry" Placeholder="E-mail" Keyboard="Email" />
+            <Entry x:Name="TelefoneEntry" Placeholder="Telefone (somente números com DDD)" Keyboard="Telephone" />
+            <HorizontalStackLayout Spacing="8">
+                <Button x:Name="SalvarBtn" Text="Salvar" Clicked="OnSalvarClicked" />
+                <Button Text="Excluir" Clicked="OnExcluirClicked" />
+                <Button Text="Limpar" Clicked="OnLimparClicked" />
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="1" x:Name="Lista" SelectionMode="Single"
+                        SelectionChanged="OnSelecionado">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Cliente">
+                    <VerticalStackLayout Padding="8">
+                        <Label Text="{Binding Nome}" FontAttributes="Bold" />
+                        <Label Text="{Binding Email}" />
+                        <Label Text="{Binding Telefone}" />
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>
