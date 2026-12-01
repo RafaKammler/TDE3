@@ -20,18 +20,21 @@ Este repositório separado foi criado depois, só para atender a orientação de
 
 ![Histórico de commits do repositório original](historico-commits.png)
 
+O print começa em 12/08. O commit de 06/08 (projeto Distance) aparece no histórico completo: https://github.com/RafaKammler/DesenvolvimentoMobile-2026/commits/master
+
 Commits do repositório original que correspondem aos TDEs:
 
 | Data | Commit | Mensagem | Trabalho |
 |---|---|---|---|
+| 06/08/2026 | [`c1de5f3`](https://github.com/RafaKammler/DesenvolvimentoMobile-2026/commit/c1de5f3) | Adicionar arquivos de projeto (projeto Distance) | **TDE1** |
 | 12/08/2026 | [`3eab534`](https://github.com/RafaKammler/DesenvolvimentoMobile-2026/commit/3eab534) | Criação de calculadora de Fórmula de Bhaskara | **TDE1** |
-| 16/09/2026 | [`04d2e12`](https://github.com/RafaKammler/DesenvolvimentoMobile-2026/commit/04d2e12) | Criação de TDE Checkboxes | **TDE2** |
+| 01/09/2026 | [`cbb0d7a`](https://github.com/RafaKammler/DesenvolvimentoMobile-2026/commit/cbb0d7a) | Criação do MathGame | **TDE2** |
 | 04/11/2026 | [`2939942`](https://github.com/RafaKammler/DesenvolvimentoMobile-2026/commit/2939942) | Criação de tde3 | **TDE3** (estrutura inicial) |
 | 04/11/2026 | [`9a1f5e7`](https://github.com/RafaKammler/DesenvolvimentoMobile-2026/commit/9a1f5e7) | Implementação de banco relacional | **TDE3** (finalização) |
 
 ## Outras entregas da disciplina
 
-- TDE1: https://github.com/RafaelKammler/TDE1
-- TDE2: https://github.com/RafaelKammler/TDE2
-- TDE3: https://github.com/RafaelKammler/TDE3
-- Trabalho final (Menuz): https://github.com/RafaelKammler/TrabalhoFinalDesenvolvimentoMobile-RafaelKammler
+- TDE1: https://github.com/RafaKammler/TDE1
+- TDE2: https://github.com/RafaKammler/TDE2
+- TDE3: https://github.com/RafaKammler/TDE3
+- Trabalho final (Menuz): https://github.com/RafaKammler/TrabalhoFinalDesenvolvimentoMobile
